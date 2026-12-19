@@ -9048,9 +9048,57 @@ Fresh ledger for **v2 + rug escape**, starting equity $30.00. The previous book 
 - v2 trades 18: WR 33%, avg win +20.6%, avg loss -67.8%, entries last 60 min 0 (floor 2/h), equity $5.81
 - Median winners vs losers: age_min 10.6/10.2, mcap 2.81e+04/7.61e+04, liq 4.36e+04/1.13e+05, pc_m5 17.3/11.6, bs_m5 4.36/1.8, holders 368/589, top10 11/15.6, entry_cost 0.515/-0.075, peak 40.5/13.9
 - Config changes: none (0 new trades since last change; need 8, or rate below floor after 45 min)
+### Self-review v2 2026-12-19 08:21 Asia/Jerusalem (auto)
+- v2 trades 18: WR 33%, avg win +20.6%, avg loss -67.8%, entries last 60 min 0 (floor 2/h), equity $5.81
+- Median winners vs losers: age_min 10.6/10.2, mcap 2.81e+04/7.61e+04, liq 4.36e+04/1.13e+05, pc_m5 17.3/11.6, bs_m5 4.36/1.8, holders 368/589, top10 11/15.6, entry_cost 0.515/-0.075, peak 40.5/13.9
+- Config changes: none (0 new trades since last change; need 8, or rate below floor after 45 min)
+### Self-review v2 2026-12-19 08:52 Asia/Jerusalem (auto)
+- v2 trades 18: WR 33%, avg win +20.6%, avg loss -67.8%, entries last 60 min 0 (floor 2/h), equity $5.81
+- Median winners vs losers: age_min 10.6/10.2, mcap 2.81e+04/7.61e+04, liq 4.36e+04/1.13e+05, pc_m5 17.3/11.6, bs_m5 4.36/1.8, holders 368/589, top10 11/15.6, entry_cost 0.515/-0.075, peak 40.5/13.9
+- Config changes: none (0 new trades since last change; need 8, or rate below floor after 45 min)
+### Self-review v2 2026-12-19 09:22 Asia/Jerusalem (auto)
+- v2 trades 18: WR 33%, avg win +20.6%, avg loss -67.8%, entries last 60 min 0 (floor 2/h), equity $5.81
+- Median winners vs losers: age_min 10.6/10.2, mcap 2.81e+04/7.61e+04, liq 4.36e+04/1.13e+05, pc_m5 17.3/11.6, bs_m5 4.36/1.8, holders 368/589, top10 11/15.6, entry_cost 0.515/-0.075, peak 40.5/13.9
+- Config changes: none (0 new trades since last change; need 8, or rate below floor after 45 min)
+### Self-review v2 2026-12-19 09:53 Asia/Jerusalem (auto)
+- v2 trades 18: WR 33%, avg win +20.6%, avg loss -67.8%, entries last 60 min 0 (floor 2/h), equity $5.81
+- Median winners vs losers: age_min 10.6/10.2, mcap 2.81e+04/7.61e+04, liq 4.36e+04/1.13e+05, pc_m5 17.3/11.6, bs_m5 4.36/1.8, holders 368/589, top10 11/15.6, entry_cost 0.515/-0.075, peak 40.5/13.9
+- Config changes: none (0 new trades since last change; need 8, or rate below floor after 45 min)
+### Self-review v2 2026-12-19 10:23 Asia/Jerusalem (auto)
+- v2 trades 18: WR 33%, avg win +20.6%, avg loss -67.8%, entries last 60 min 0 (floor 2/h), equity $5.81
+- Median winners vs losers: age_min 10.6/10.2, mcap 2.81e+04/7.61e+04, liq 4.36e+04/1.13e+05, pc_m5 17.3/11.6, bs_m5 4.36/1.8, holders 368/589, top10 11/15.6, entry_cost 0.515/-0.075, peak 40.5/13.9
+- Config changes: none (0 new trades since last change; need 8, or rate below floor after 45 min)
+### Self-review v2 2026-12-19 10:54 Asia/Jerusalem (auto)
+- v2 trades 18: WR 33%, avg win +20.6%, avg loss -67.8%, entries last 60 min 0 (floor 2/h), equity $5.81
+- Median winners vs losers: age_min 10.6/10.2, mcap 2.81e+04/7.61e+04, liq 4.36e+04/1.13e+05, pc_m5 17.3/11.6, bs_m5 4.36/1.8, holders 368/589, top10 11/15.6, entry_cost 0.515/-0.075, peak 40.5/13.9
+- Config changes: none (0 new trades since last change; need 8, or rate below floor after 45 min)
+### Self-review v2 2026-12-19 11:24 Asia/Jerusalem (auto)
+- v2 trades 18: WR 33%, avg win +20.6%, avg loss -67.8%, entries last 60 min 0 (floor 2/h), equity $5.81
+- Median winners vs losers: age_min 10.6/10.2, mcap 2.81e+04/7.61e+04, liq 4.36e+04/1.13e+05, pc_m5 17.3/11.6, bs_m5 4.36/1.8, holders 368/589, top10 11/15.6, entry_cost 0.515/-0.075, peak 40.5/13.9
+- Config changes: none (0 new trades since last change; need 8, or rate below floor after 45 min)
+### Self-review v2 2026-12-19 11:55 Asia/Jerusalem (auto)
+- v2 trades 18: WR 33%, avg win +20.6%, avg loss -67.8%, entries last 60 min 0 (floor 2/h), equity $5.81
+- Median winners vs losers: age_min 10.6/10.2, mcap 2.81e+04/7.61e+04, liq 4.36e+04/1.13e+05, pc_m5 17.3/11.6, bs_m5 4.36/1.8, holders 368/589, top10 11/15.6, entry_cost 0.515/-0.075, peak 40.5/13.9
+- Config changes: none (0 new trades since last change; need 8, or rate below floor after 45 min)
+### Self-review v2 2026-12-19 12:25 Asia/Jerusalem (auto)
+- v2 trades 18: WR 33%, avg win +20.6%, avg loss -67.8%, entries last 60 min 0 (floor 2/h), equity $5.81
+- Median winners vs losers: age_min 10.6/10.2, mcap 2.81e+04/7.61e+04, liq 4.36e+04/1.13e+05, pc_m5 17.3/11.6, bs_m5 4.36/1.8, holders 368/589, top10 11/15.6, entry_cost 0.515/-0.075, peak 40.5/13.9
+- Config changes: none (0 new trades since last change; need 8, or rate below floor after 45 min)
+### Self-review v2 2026-12-19 12:55 Asia/Jerusalem (auto)
+- v2 trades 18: WR 33%, avg win +20.6%, avg loss -67.8%, entries last 60 min 0 (floor 2/h), equity $5.81
+- Median winners vs losers: age_min 10.6/10.2, mcap 2.81e+04/7.61e+04, liq 4.36e+04/1.13e+05, pc_m5 17.3/11.6, bs_m5 4.36/1.8, holders 368/589, top10 11/15.6, entry_cost 0.515/-0.075, peak 40.5/13.9
+- Config changes: none (0 new trades since last change; need 8, or rate below floor after 45 min)
+### Self-review v2 2026-12-19 13:25 Asia/Jerusalem (auto)
+- v2 trades 18: WR 33%, avg win +20.6%, avg loss -67.8%, entries last 60 min 0 (floor 2/h), equity $5.81
+- Median winners vs losers: age_min 10.6/10.2, mcap 2.81e+04/7.61e+04, liq 4.36e+04/1.13e+05, pc_m5 17.3/11.6, bs_m5 4.36/1.8, holders 368/589, top10 11/15.6, entry_cost 0.515/-0.075, peak 40.5/13.9
+- Config changes: none (0 new trades since last change; need 8, or rate below floor after 45 min)
+### Self-review v2 2026-12-19 13:31 Asia/Jerusalem (auto)
+- v2 trades 18: WR 33%, avg win +20.6%, avg loss -67.8%, entries last 60 min 0 (floor 2/h), equity $5.81
+- Median winners vs losers: age_min 10.6/10.2, mcap 2.81e+04/7.61e+04, liq 4.36e+04/1.13e+05, pc_m5 17.3/11.6, bs_m5 4.36/1.8, holders 368/589, top10 11/15.6, entry_cost 0.515/-0.075, peak 40.5/13.9
+- Config changes: none (0 new trades since last change; need 8, or rate below floor after 45 min)
 
 <!-- AGGREGATE -->
-## Aggregate SWING (auto-regenerated 2026-12-19 07:51 Asia/Jerusalem)
+## Aggregate SWING (auto-regenerated 2026-12-19 13:31 Asia/Jerusalem)
 
 Only 0 closed trades - too few for statistical lessons (need >=5, ideally 30+).
 
